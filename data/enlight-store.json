@@ -1,0 +1,670 @@
+{
+  "profiles": {
+    "demo-student": {
+      "id": "demo-student",
+      "displayName": "Alex",
+      "username": "alex_learns",
+      "emailMasked": "d•••@enlight.demo",
+      "groupId": "solar_dominion",
+      "groupContributedXp": 570,
+      "quarterTrophiesWon": 1,
+      "ageGroup": "14_plus",
+      "preferences": [
+        "visual",
+        "reading",
+        "practice"
+      ],
+      "favoriteSubjects": [
+        "coding-14p",
+        "current-affairs-14p"
+      ],
+      "learnerTitle": "The Pattern Finder",
+      "onboardingComplete": true,
+      "isDemoMode": true,
+      "xp": 570,
+      "level": 5,
+      "streakDays": 5,
+      "longestStreakDays": 8,
+      "weeklyMinutes": 95,
+      "weeklyGoalMinutes": 150,
+      "reviewStreakDays": 2,
+      "comebackBonusAvailable": false,
+      "dailyChallengeCompleted": false,
+      "achievements": [
+        {
+          "badgeId": "badge-doc-studio",
+          "earnedAt": "2026-12-19T13:22:54.259Z",
+          "note": "Converted 365 Data Science_SQL BASICS_sm.pdf into a multi-format lesson"
+        },
+        {
+          "badgeId": "badge-first-step",
+          "earnedAt": "2026-12-19T13:18:46.244Z",
+          "note": "Completed your opening demo lesson."
+        },
+        {
+          "badgeId": "badge-visual-mind",
+          "earnedAt": "2026-12-19T13:18:46.244Z",
+          "note": "Explored nodes in an interactive concept map."
+        },
+        {
+          "badgeId": "badge-streak-3",
+          "earnedAt": "2026-12-19T13:18:46.244Z",
+          "note": "Kept a calm 3-day learning rhythm."
+        },
+        {
+          "badgeId": "badge-quarter-cup",
+          "earnedAt": "2026-12-19T13:18:46.244Z",
+          "note": "Solar Dominion holds the reigning Quarter Cup trophy."
+        }
+      ],
+      "progress": {
+        "lesson-algorithms": {
+          "lessonId": "lesson-algorithms",
+          "subjectId": "coding-14p",
+          "completed": true,
+          "masteryPercent": 84,
+          "bestScore": 84,
+          "attempts": 1,
+          "minutesSpent": 18,
+          "lastStyleUsed": "visual",
+          "missedConcepts": [
+            "Trade-off analysis"
+          ],
+          "lastVisitedAt": "2026-12-19T13:18:46.244Z"
+        },
+        "lesson-media-literacy": {
+          "lessonId": "lesson-media-literacy",
+          "subjectId": "current-affairs-14p",
+          "completed": false,
+          "masteryPercent": 52,
+          "bestScore": 55,
+          "attempts": 1,
+          "minutesSpent": 11,
+          "lastStyleUsed": "real_world",
+          "missedConcepts": [
+            "Primary vs secondary"
+          ],
+          "lastVisitedAt": "2026-12-19T13:18:46.244Z"
+        }
+      },
+      "assessments": [
+        {
+          "id": "assess-demo-1",
+          "lessonId": "lesson-algorithms",
+          "lessonTitle": "Programming Logic and Algorithms",
+          "score": 3,
+          "total": 4,
+          "percent": 75,
+          "strengths": [
+            "Binary search precondition",
+            "Logarithmic growth"
+          ],
+          "areasToReview": [
+            "Trade-off analysis"
+          ],
+          "recommendedNextLessonId": "lesson-media-literacy",
+          "encouragement": "You are building strong intuition—one quick review locks in the full concept.",
+          "xpEarned": 60,
+          "createdAt": "2026-12-19T13:18:46.244Z"
+        }
+      ],
+      "settings": {
+        "theme": "light",
+        "fontScale": "default",
+        "reducedMotion": false,
+        "captionsEnabled": true,
+        "speechRate": 1,
+        "pauseStreakReminders": false,
+        "shortFormModeAllowed": true
+      },
+      "createdAt": "2026-12-19T13:18:46.244Z"
+    },
+    "user_7bbf77fe876f": {
+      "id": "user_7bbf77fe876f",
+      "displayName": "Hasini",
+      "username": "manda",
+      "emailMasked": "h•••@gmail.com",
+      "groupId": "valkyrie_order",
+      "groupContributedXp": 70,
+      "quarterTrophiesWon": 0,
+      "ageGroup": "14_plus",
+      "preferences": [
+        "visual",
+        "practice",
+        "reading",
+        "audio",
+        "stories",
+        "short_videos"
+      ],
+      "favoriteSubjects": [
+        "coding-14p",
+        "business-14p",
+        "adv-science-14p",
+        "current-affairs-14p",
+        "politics-14p"
+      ],
+      "learnerTitle": "The Story Strategist",
+      "onboardingComplete": true,
+      "isDemoMode": true,
+      "xp": 70,
+      "level": 1,
+      "streakDays": 1,
+      "longestStreakDays": 1,
+      "weeklyMinutes": 0,
+      "weeklyGoalMinutes": 120,
+      "reviewStreakDays": 0,
+      "comebackBonusAvailable": false,
+      "dailyChallengeCompleted": false,
+      "achievements": [],
+      "progress": {},
+      "assessments": [],
+      "settings": {
+        "theme": "light",
+        "fontScale": "default",
+        "reducedMotion": false,
+        "captionsEnabled": true,
+        "speechRate": 1,
+        "pauseStreakReminders": false,
+        "shortFormModeAllowed": true
+      },
+      "createdAt": "2026-12-19T11:09:50.888Z"
+    },
+    "user_5b9cf64b3aa3": {
+      "id": "user_5b9cf64b3aa3",
+      "displayName": "Hasini",
+      "username": "hasini7",
+      "emailMasked": "h•••@gmail.com",
+      "groupId": "cipher_legion",
+      "groupContributedXp": 15,
+      "quarterTrophiesWon": 0,
+      "ageGroup": "14_plus",
+      "preferences": [
+        "visual",
+        "practice",
+        "short_videos",
+        "stories"
+      ],
+      "favoriteSubjects": [],
+      "learnerTitle": "The Story Strategist",
+      "onboardingComplete": true,
+      "isDemoMode": true,
+      "xp": 15,
+      "level": 1,
+      "streakDays": 0,
+      "longestStreakDays": 0,
+      "weeklyMinutes": 0,
+      "weeklyGoalMinutes": 120,
+      "reviewStreakDays": 0,
+      "comebackBonusAvailable": false,
+      "dailyChallengeCompleted": false,
+      "achievements": [
+        {
+          "badgeId": "badge-visual-mind",
+          "earnedAt": "2026-12-19T13:02:23.923Z",
+          "note": "Inspected interactive diagram nodes"
+        }
+      ],
+      "progress": {},
+      "assessments": [],
+      "settings": {
+        "theme": "light",
+        "fontScale": "default",
+        "reducedMotion": false,
+        "captionsEnabled": true,
+        "speechRate": 1,
+        "pauseStreakReminders": false,
+        "shortFormModeAllowed": true
+      },
+      "createdAt": "2026-12-19T12:58:48.385Z"
+    }
+  },
+  "groups": [
+    {
+      "id": "obsidian_vanguard",
+      "name": "Obsidian Vanguard",
+      "motto": "Built in shadow. Sharp by design.",
+      "accent": "indigo",
+      "memberCount": 24,
+      "quarterXp": 11840,
+      "allTimeXp": 46200,
+      "trophiesWon": 1
+    },
+    {
+      "id": "solar_dominion",
+      "name": "Solar Dominion",
+      "motto": "Unstoppable momentum. Brighter clarity.",
+      "accent": "amber",
+      "memberCount": 25,
+      "quarterXp": 12340,
+      "allTimeXp": 49100,
+      "trophiesWon": 2
+    },
+    {
+      "id": "apex_syndicate",
+      "name": "Apex Syndicate",
+      "motto": "Precision over noise. Always climbing.",
+      "accent": "cyan",
+      "memberCount": 24,
+      "quarterXp": 11960,
+      "allTimeXp": 45120,
+      "trophiesWon": 0
+    },
+    {
+      "id": "cipher_legion",
+      "name": "Cipher Legion",
+      "motto": "Decode complexity. Own the signal.",
+      "accent": "violet",
+      "memberCount": 25,
+      "quarterXp": 11635,
+      "allTimeXp": 43895,
+      "trophiesWon": 1
+    },
+    {
+      "id": "valkyrie_order",
+      "name": "Valkyrie Order",
+      "motto": "Steady courage. Rise every quarter.",
+      "accent": "mint",
+      "memberCount": 25,
+      "quarterXp": 11820,
+      "allTimeXp": 44730,
+      "trophiesWon": 0
+    }
+  ],
+  "quarterLabel": "Q4 2026",
+  "previousChampionGroupId": "solar_dominion",
+  "customLessons": [
+    {
+      "id": "doc-lesson-1797686573982",
+      "subjectId": "current-affairs-14p",
+      "subjectName": "Document Studio",
+      "ageGroup": "14_plus",
+      "title": "365 Data Science SQL BASICS sm",
+      "subtitle": "Converted from 365 Data Science_SQL BASICS_sm.pdf into text, audio narration, storyboard video, and practice.",
+      "estimatedMinutes": 20,
+      "difficulty": "intermediate",
+      "summary": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2. THE ",
+      "sourceMeta": {
+        "source": "365 Data Science_SQL BASICS_sm.pdf",
+        "date": "Dec 19, 2026"
+      },
+      "isCustomDocumentLesson": true,
+      "sourceFilename": "365 Data Science_SQL BASICS_sm.pdf",
+      "createdAt": "2026-12-19T13:22:54.005Z",
+      "explanations": {
+        "simple": {
+          "title": "Plain-Language Summary",
+          "lead": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2.",
+          "sections": [
+            {
+              "heading": "Understanding Theory",
+              "content": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "heading": "Connecting Definition & Language",
+              "content": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+              "example": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "analogy": "Think of \"365 Data Science SQL BASICS sm\" as a map where Theory is your landmark and Definition shows the route forward.",
+          "reflectiveQuestion": "How would you explain \"365 Data Science SQL BASICS sm\" to a friend in two clear sentences?",
+          "sourceMeta": {
+            "source": "Uploaded file: 365 Data Science_SQL BASICS_sm.pdf",
+            "date": "Dec 2026",
+            "confidenceLabel": "evergreen"
+          },
+          "style": "simple",
+          "generatedBy": "curated"
+        },
+        "story": {
+          "title": "Narrative Walk-Through",
+          "lead": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2.",
+          "sections": [
+            {
+              "heading": "Understanding Theory",
+              "content": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "heading": "Connecting Definition & Language",
+              "content": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+              "example": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "analogy": "Think of \"365 Data Science SQL BASICS sm\" as a map where Theory is your landmark and Definition shows the route forward.",
+          "reflectiveQuestion": "How would you explain \"365 Data Science SQL BASICS sm\" to a friend in two clear sentences?",
+          "sourceMeta": {
+            "source": "Uploaded file: 365 Data Science_SQL BASICS_sm.pdf",
+            "date": "Dec 2026",
+            "confidenceLabel": "evergreen"
+          },
+          "style": "story",
+          "generatedBy": "curated"
+        },
+        "visual": {
+          "title": "Visual Structure View",
+          "lead": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2.",
+          "sections": [
+            {
+              "heading": "Understanding Theory",
+              "content": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "heading": "Connecting Definition & Language",
+              "content": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+              "example": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "analogy": "Think of \"365 Data Science SQL BASICS sm\" as a map where Theory is your landmark and Definition shows the route forward.",
+          "reflectiveQuestion": "How would you explain \"365 Data Science SQL BASICS sm\" to a friend in two clear sentences?",
+          "sourceMeta": {
+            "source": "Uploaded file: 365 Data Science_SQL BASICS_sm.pdf",
+            "date": "Dec 2026",
+            "confidenceLabel": "evergreen"
+          },
+          "style": "visual",
+          "generatedBy": "curated"
+        },
+        "real_world": {
+          "title": "Applied Takeaways",
+          "lead": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2.",
+          "sections": [
+            {
+              "heading": "Understanding Theory",
+              "content": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "heading": "Connecting Definition & Language",
+              "content": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+              "example": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "analogy": "Think of \"365 Data Science SQL BASICS sm\" as a map where Theory is your landmark and Definition shows the route forward.",
+          "reflectiveQuestion": "How would you explain \"365 Data Science SQL BASICS sm\" to a friend in two clear sentences?",
+          "sourceMeta": {
+            "source": "Uploaded file: 365 Data Science_SQL BASICS_sm.pdf",
+            "date": "Dec 2026",
+            "confidenceLabel": "evergreen"
+          },
+          "style": "real_world",
+          "generatedBy": "curated"
+        },
+        "step_by_step": {
+          "title": "Step-by-Step Breakdown",
+          "lead": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2.",
+          "sections": [
+            {
+              "heading": "Understanding Theory",
+              "content": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "heading": "Connecting Definition & Language",
+              "content": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+              "example": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "analogy": "Think of \"365 Data Science SQL BASICS sm\" as a map where Theory is your landmark and Definition shows the route forward.",
+          "reflectiveQuestion": "How would you explain \"365 Data Science SQL BASICS sm\" to a friend in two clear sentences?",
+          "sourceMeta": {
+            "source": "Uploaded file: 365 Data Science_SQL BASICS_sm.pdf",
+            "date": "Dec 2026",
+            "confidenceLabel": "evergreen"
+          },
+          "style": "step_by_step",
+          "generatedBy": "curated"
+        },
+        "exam_focused": {
+          "title": "Revision Checkpoints",
+          "lead": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2.",
+          "sections": [
+            {
+              "heading": "Understanding Theory",
+              "content": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "heading": "Connecting Definition & Language",
+              "content": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+              "example": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "analogy": "Think of \"365 Data Science SQL BASICS sm\" as a map where Theory is your landmark and Definition shows the route forward.",
+          "reflectiveQuestion": "How would you explain \"365 Data Science SQL BASICS sm\" to a friend in two clear sentences?",
+          "sourceMeta": {
+            "source": "Uploaded file: 365 Data Science_SQL BASICS_sm.pdf",
+            "date": "Dec 2026",
+            "confidenceLabel": "evergreen"
+          },
+          "style": "exam_focused",
+          "generatedBy": "curated"
+        }
+      },
+      "diagrams": [
+        {
+          "id": "diag-doc-lesson-1797686573982",
+          "type": "flowchart",
+          "title": "Concept Flow: 365 Data Science SQL BASICS sm",
+          "summary": "Click any node extracted from your document to inspect its supporting idea.",
+          "nodes": [
+            {
+              "id": "d1",
+              "label": "Theory",
+              "detail": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2."
+            },
+            {
+              "id": "d2",
+              "label": "Definition",
+              "detail": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "id": "d3",
+              "label": "Language",
+              "detail": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3."
+            },
+            {
+              "id": "d4",
+              "label": "Keywords",
+              "detail": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "edges": [
+            {
+              "from": "d1",
+              "to": "d2",
+              "label": "leads to"
+            },
+            {
+              "from": "d2",
+              "to": "d3",
+              "label": "applies as"
+            },
+            {
+              "from": "d3",
+              "to": "d4",
+              "label": "shows"
+            }
+          ]
+        },
+        {
+          "id": "diag-map-doc-lesson-1797686573982",
+          "type": "mind_map",
+          "title": "Main Idea Map",
+          "summary": "Quick overview of themes spotted in your notes.",
+          "nodes": [
+            {
+              "id": "mm0",
+              "label": "365 Data Science SQL BASICS ",
+              "detail": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2."
+            },
+            {
+              "id": "mm1",
+              "label": "Theory",
+              "detail": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+            },
+            {
+              "id": "mm2",
+              "label": "Definition",
+              "detail": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3."
+            },
+            {
+              "id": "mm3",
+              "label": "Language",
+              "detail": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+            }
+          ],
+          "edges": [
+            {
+              "from": "mm0",
+              "to": "mm1"
+            },
+            {
+              "from": "mm0",
+              "to": "mm2"
+            },
+            {
+              "from": "mm0",
+              "to": "mm3"
+            }
+          ]
+        }
+      ],
+      "story": {
+        "title": "Inside 365 Data Science SQL BASICS sm",
+        "setting": "Interactive study desk",
+        "characters": [
+          "Maya (note-taker)",
+          "Leo (curious friend)"
+        ],
+        "segments": [
+          {
+            "heading": "Finding the signal",
+            "body": "Instead of memorizing every line of 365 Data Science_SQL BASICS_sm.pdf at once, Maya circled the core idea: SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2."
+          },
+          {
+            "heading": "Making it stick",
+            "body": "Then Leo asked why it mattered, and Maya connected it straight to the next point: THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+          }
+        ],
+        "keyConcept": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE ",
+        "reflectionQuestions": [
+          "Which point from 365 Data Science_SQL BASICS_sm.pdf feels clearest to you right now?",
+          "Which idea would you like to revisit with an extra example?"
+        ]
+      },
+      "media": {
+        "heroImage": "/src/assets/images/studio_doc_transform_1797676614602.jpg",
+        "audioScript": "Welcome to your audio lesson for 365 Data Science SQL BASICS sm. First key idea: SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2. Next: THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4. To tie everything together: THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3. Before wrapping up, pause and ask yourself how you would summarize Theory in one sentence.",
+        "durationLabel": "2 min 00 sec",
+        "transcript": [
+          {
+            "time": "0:00",
+            "line": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2."
+          },
+          {
+            "time": "0:35",
+            "line": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4."
+          },
+          {
+            "time": "1:10",
+            "line": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3."
+          },
+          {
+            "time": "1:40",
+            "line": "THE SQL INSERT STATEMENT • The INSERT Statement • Inserting Data INTO a New Table 5."
+          }
+        ],
+        "videoTitle": "Storyboard Lesson: 365 Data Science SQL BASICS sm",
+        "scenes": [
+          {
+            "id": "doc-lesson-1797686573982-s1",
+            "timestamp": "0:00",
+            "durationSec": 6,
+            "title": "Opening Idea",
+            "caption": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Co",
+            "narration": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Transaction Control Language (TCL) • SQL Syntax TABLE OF CONTENTS LET’S BREAK THINGS DOWN -- 2 of 226 -- TABLE OF CONTENTS LET’S BREAK THINGS DOWN 2.",
+            "visualPrompt": "Clean title frame for Theory",
+            "accent": "indigo"
+          },
+          {
+            "id": "doc-lesson-1797686573982-s2",
+            "timestamp": "0:40",
+            "durationSec": 6,
+            "title": "Definition",
+            "caption": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NUL",
+            "narration": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NULL / IS NULL • Other Comparison Operators • Select Distinct • Introduction to Aggregate Functions • GROUP BY • HAVING • WHERE vs HAVING • LIMIT -- 3 of 226 -- 4.",
+            "visualPrompt": "Diagram block connecting Theory to Definition",
+            "accent": "sky"
+          },
+          {
+            "id": "doc-lesson-1797686573982-s3",
+            "timestamp": "1:20",
+            "durationSec": 6,
+            "title": "Language",
+            "caption": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+            "narration": "THE SQL UPDATE STATEMENT • TCL’s COMMIT and ROLLBACK • The UPDATE Statement TABLE OF CONTENTS LET’S BREAK THINGS DOWN 3.",
+            "visualPrompt": "Applied takeaway card for Language",
+            "accent": "mint"
+          }
+        ],
+        "brainrotCards": [
+          {
+            "id": "doc-lesson-1797686573982-b1",
+            "hook": "TL;DR of 365 Data Science SQL BASICS sm:",
+            "punchline": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control Language (DCL) • Tran",
+            "caption": "Key point #1 unlocked.",
+            "accent": "indigo"
+          },
+          {
+            "id": "doc-lesson-1797686573982-b2",
+            "hook": "Don’t miss this connection:",
+            "punchline": "THE SQL SELECT STATEMENT • SELECT…FROM… • WHERE • AND • OR • Operator Precedence • Wildcard Characters • BETWEEN…AND… • IS NOT NUL",
+            "caption": "Now you remember the core loop.",
+            "accent": "mint"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "doc-lesson-1797686573982-q1",
+          "lessonId": "doc-lesson-1797686573982",
+          "type": "multiple_choice",
+          "difficulty": "foundational",
+          "prompt": "Which statement best matches the opening focus of \"365 Data Science SQL BASICS sm\"?",
+          "options": [
+            "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control L",
+            "It recommends skipping all notes.",
+            "It removes context from the source.",
+            "It only covers unrelated trivia."
+          ],
+          "correctAnswer": "SQL THEORY • Data Definition Language (DDL) • SQL Keywords • Data Manipulation Language (DML) • Data Control L",
+          "explanation": "This point directly reflects the primary takeaway extracted from 365 Data Science_SQL BASICS_sm.pdf.",
+          "conceptTag": "Theory"
+        },
+        {
+          "id": "doc-lesson-1797686573982-q2",
+          "lessonId": "doc-lesson-1797686573982",
+          "type": "true_false",
+          "difficulty": "foundational",
+          "prompt": "True or False: Summarizing source material in your own words helps reveal gaps in understanding.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correctAnswer": "True",
+          "explanation": "Active recall strengthens memory far better than passively rereading highlights.",
+          "conceptTag": "Active recall"
+        },
+        {
+          "id": "doc-lesson-1797686573982-q3",
+          "lessonId": "doc-lesson-1797686573982",
+          "type": "short_answer",
+          "difficulty": "developing",
+          "prompt": "Write one takeaway from \"365 Data Science SQL BASICS sm\" you want to remember tomorrow.",
+          "correctAnswer": "theory",
+          "explanation": "Nice reflection—connecting Theory and Definition in your own words locks the document into long-term memory.",
+          "conceptTag": "Definition"
+        }
+      ]
+    }
+  ],
+  "feedback": [],
+  "sourceDocuments": [],
+  "memories": []
+}

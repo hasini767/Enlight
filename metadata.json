@@ -1,0 +1,6 @@
+{
+  "name": "enlight",
+  "description": "Understand more. Remember better. Learn your way. An adaptive learning platform with age-appropriate explanations, interactive visuals, story mode, audio/video narration, gamified practice, and document-to-lesson conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
